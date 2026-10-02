@@ -6,45 +6,72 @@
       <stop offset="1" stop-color="#071019"/>
     </linearGradient>
     <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#7FE3FF"/>
+      <stop offset="0" stop-color="#8FEBFF"/>
       <stop offset="0.5" stop-color="#2C9CF0"/>
-      <stop offset="1" stop-color="#5B8DEF"/>
+      <stop offset="1" stop-color="#6E8BFF"/>
     </linearGradient>
-    <radialGradient id="core" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#0D1B2A" stop-opacity="0.95"/>
-      <stop offset="1" stop-color="#0D1B2A" stop-opacity="0"/>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2C9CF0" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#4FD1FF" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#2C9CF0" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4FD1FF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#4FD1FF" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#4FD1FF" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2C9CF0" stop-opacity="0.30"/>
+      <stop offset="0.55" stop-color="#2C9CF0" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#2C9CF0" stop-opacity="0"/>
     </radialGradient>
-    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
-      <feGaussianBlur stdDeviation="2.4" result="b"/>
+    <radialGradient id="vignette" cx="0.5" cy="0.5" r="0.75">
+      <stop offset="0.6" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.45"/>
+    </radialGradient>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#15314A"/>
+    </pattern>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
-    <filter id="tglow" x="-30%" y="-40%" width="160%" height="180%">
-      <feGaussianBlur stdDeviation="3.5" result="b"/>
+    <filter id="tglow" x="-30%" y="-60%" width="160%" height="220%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
     <style>
-      @keyframes nodePulse { 0%,100%{opacity:.5} 50%{opacity:1} }
-      @keyframes linkPulse { 0%,100%{stroke-opacity:.08} 50%{stroke-opacity:.42} }
-      @keyframes titleFade { 0%{opacity:0;transform:translateY(6px)} 100%{opacity:1;transform:translateY(0)} }
+      @keyframes nodePulse { 0%,100%{opacity:.45} 50%{opacity:1} }
+      @keyframes linkPulse { 0%,100%{stroke-opacity:.07} 50%{stroke-opacity:.4} }
+      @keyframes titleFade { 0%{opacity:0;transform:translateY(7px)} 100%{opacity:1;transform:translateY(0)} }
       @keyframes subFade   { 0%{opacity:0} 100%{opacity:.85} }
-      @keyframes underline  { 0%{width:0;opacity:0} 100%{width:250px;opacity:1} }
-      .links line { stroke:#2C9CF0; stroke-width:1; stroke-opacity:.10; animation:linkPulse 4.5s ease-in-out infinite; }
+      @keyframes ruleGrow  { 0%{opacity:0;transform:scaleX(0)} 100%{opacity:1;transform:scaleX(1)} }
+      @keyframes haloBreath{ 0%,100%{opacity:.6} 50%{opacity:1} }
+      @keyframes dashMove  { to{ stroke-dashoffset:-240 } }
+      .links line { stroke:#2C9CF0; stroke-width:1; stroke-opacity:.09; animation:linkPulse 4.5s ease-in-out infinite; }
       .links line:nth-child(2n){ animation-duration:5.5s; animation-delay:.5s; }
       .links line:nth-child(3n){ animation-duration:3.6s; animation-delay:1s; stroke:#4FD1FF; }
       .links line:nth-child(5n){ animation-duration:6.2s; animation-delay:1.7s; }
       .links line:nth-child(7n){ animation-delay:2.3s; }
       .nodes circle { fill:#4FD1FF; filter:url(#glow); animation:nodePulse 3s ease-in-out infinite; }
-      .nodes circle:nth-child(2n){ animation-delay:.4s; animation-duration:3.7s; fill:#7FE3FF; }
+      .nodes circle:nth-child(2n){ animation-delay:.4s; animation-duration:3.7s; fill:#8FEBFF; }
       .nodes circle:nth-child(3n){ animation-delay:.9s; animation-duration:2.6s; }
-      .nodes circle:nth-child(5n){ animation-delay:1.5s; fill:#5B8DEF; }
+      .nodes circle:nth-child(5n){ animation-delay:1.5s; fill:#6E8BFF; }
+      .halo  { animation: haloBreath 5s ease-in-out infinite; }
       .brand { animation: titleFade 1.1s ease-out both; }
       .sub   { animation: subFade 1.4s ease-out .5s both; }
-      .rule  { animation: underline 1.2s ease-out .4s both; }
+      .rule  { transform-box: fill-box; transform-origin: center; animation: ruleGrow 1.1s ease-out .4s both; }
+      .circuit { stroke-dasharray:60 180; animation: dashMove 4s linear infinite; }
     </style>
   </defs>
 
   <rect width="1200" height="300" fill="url(#bg)"/>
-  <rect width="1200" height="300" fill="url(#bg)" opacity="0"/>
+  <rect width="1200" height="300" fill="url(#grid)" opacity="0.5"/>
+
+  <!-- scanning light sweep -->
+  <rect x="-360" y="0" width="360" height="300" fill="url(#sweep)">
+    <animate attributeName="x" from="-360" to="1200" dur="7s" repeatCount="indefinite"/>
+  </rect>
 
   <!-- connections -->
   <g class="links">
@@ -65,16 +92,24 @@
     <line x1="910" y1="250" x2="1090" y2="90"/><line x1="910" y1="250" x2="1090" y2="150"/><line x1="910" y1="250" x2="1090" y2="210"/>
   </g>
 
-  <!-- traveling signals -->
-  <g fill="#8FEBFF">
-    <circle cx="0" cy="0" r="2.6"><animateMotion dur="2.6s" repeatCount="indefinite" path="M110,150 L290,130"/></circle>
-    <circle cx="0" cy="0" r="2.6"><animateMotion dur="2.6s" begin="0.6s" repeatCount="indefinite" path="M290,130 L470,150"/></circle>
-    <circle cx="0" cy="0" r="2.6"><animateMotion dur="3.1s" begin="0.3s" repeatCount="indefinite" path="M110,90 L290,190"/></circle>
-    <circle cx="0" cy="0" r="2.6"><animateMotion dur="2.9s" begin="1.1s" repeatCount="indefinite" path="M290,250 L470,210"/></circle>
-    <circle cx="0" cy="0" r="2.6"><animateMotion dur="2.7s" begin="0.2s" repeatCount="indefinite" path="M730,150 L910,130"/></circle>
-    <circle cx="0" cy="0" r="2.6"><animateMotion dur="2.7s" begin="0.9s" repeatCount="indefinite" path="M910,130 L1090,150"/></circle>
-    <circle cx="0" cy="0" r="2.6"><animateMotion dur="3.2s" begin="0.5s" repeatCount="indefinite" path="M730,90 L910,250"/></circle>
-    <circle cx="0" cy="0" r="2.6"><animateMotion dur="3.0s" begin="1.4s" repeatCount="indefinite" path="M910,190 L1090,90"/></circle>
+  <!-- traveling signals with comet trail -->
+  <g fill="#BFF2FF">
+    <circle cx="0" cy="0" r="2.8"><animateMotion dur="2.6s" repeatCount="indefinite" path="M110,150 L290,130"/></circle>
+    <circle cx="0" cy="0" r="1.8" opacity="0.55"><animateMotion dur="2.6s" begin="0.09s" repeatCount="indefinite" path="M110,150 L290,130"/></circle>
+    <circle cx="0" cy="0" r="2.8"><animateMotion dur="2.6s" begin="0.6s" repeatCount="indefinite" path="M290,130 L470,150"/></circle>
+    <circle cx="0" cy="0" r="1.8" opacity="0.55"><animateMotion dur="2.6s" begin="0.69s" repeatCount="indefinite" path="M290,130 L470,150"/></circle>
+    <circle cx="0" cy="0" r="2.8"><animateMotion dur="3.1s" begin="0.3s" repeatCount="indefinite" path="M110,90 L290,190"/></circle>
+    <circle cx="0" cy="0" r="1.8" opacity="0.55"><animateMotion dur="3.1s" begin="0.39s" repeatCount="indefinite" path="M110,90 L290,190"/></circle>
+    <circle cx="0" cy="0" r="2.8"><animateMotion dur="2.9s" begin="1.1s" repeatCount="indefinite" path="M290,250 L470,210"/></circle>
+    <circle cx="0" cy="0" r="1.8" opacity="0.55"><animateMotion dur="2.9s" begin="1.19s" repeatCount="indefinite" path="M290,250 L470,210"/></circle>
+    <circle cx="0" cy="0" r="2.8"><animateMotion dur="2.7s" begin="0.2s" repeatCount="indefinite" path="M730,150 L910,130"/></circle>
+    <circle cx="0" cy="0" r="1.8" opacity="0.55"><animateMotion dur="2.7s" begin="0.29s" repeatCount="indefinite" path="M730,150 L910,130"/></circle>
+    <circle cx="0" cy="0" r="2.8"><animateMotion dur="2.7s" begin="0.9s" repeatCount="indefinite" path="M910,130 L1090,150"/></circle>
+    <circle cx="0" cy="0" r="1.8" opacity="0.55"><animateMotion dur="2.7s" begin="0.99s" repeatCount="indefinite" path="M910,130 L1090,150"/></circle>
+    <circle cx="0" cy="0" r="2.8"><animateMotion dur="3.2s" begin="0.5s" repeatCount="indefinite" path="M730,90 L910,250"/></circle>
+    <circle cx="0" cy="0" r="1.8" opacity="0.55"><animateMotion dur="3.2s" begin="0.59s" repeatCount="indefinite" path="M730,90 L910,250"/></circle>
+    <circle cx="0" cy="0" r="2.8"><animateMotion dur="3.0s" begin="1.4s" repeatCount="indefinite" path="M910,190 L1090,90"/></circle>
+    <circle cx="0" cy="0" r="1.8" opacity="0.55"><animateMotion dur="3.0s" begin="1.49s" repeatCount="indefinite" path="M910,190 L1090,90"/></circle>
   </g>
 
   <!-- nodes -->
@@ -88,10 +123,16 @@
   </g>
 
   <!-- center title -->
-  <rect x="410" y="70" width="380" height="160" fill="url(#core)"/>
+  <ellipse class="halo" cx="600" cy="148" rx="235" ry="82" fill="url(#halo)"/>
   <g text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif">
-    <text class="brand" x="600" y="145" font-size="52" font-weight="700" fill="url(#title)" filter="url(#tglow)" letter-spacing="1">The Codebase</text>
-    <rect class="rule" x="475" y="162" height="2" rx="1" fill="#2C9CF0"/>
-    <text class="sub" x="600" y="192" font-size="15" font-weight="500" fill="#9FB6D6" font-family="'Fira Code','Courier New',monospace" letter-spacing="2">AI · DATA · SECURITY ENGINEERING</text>
+    <text class="brand" x="600" y="146" font-size="54" font-weight="700" fill="url(#title)" filter="url(#tglow)" letter-spacing="1">The Codebase</text>
+    <rect class="rule" x="470" y="164" width="260" height="2" rx="1" fill="#2C9CF0"/>
+    <text class="sub" x="600" y="194" font-size="14.5" font-weight="500" fill="#A7BED9" font-family="'Fira Code','Courier New',monospace" letter-spacing="3">AI · DATA · SECURITY ENGINEERING</text>
   </g>
+
+  <!-- animated circuit borders -->
+  <line class="circuit" x1="0" y1="2" x2="1200" y2="2" stroke="url(#edge)" stroke-width="2"/>
+  <line class="circuit" x1="0" y1="298" x2="1200" y2="298" stroke="url(#edge)" stroke-width="2"/>
+
+  <rect width="1200" height="300" fill="url(#vignette)"/>
 </svg>
