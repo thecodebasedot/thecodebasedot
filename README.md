@@ -1,5 +1,5 @@
 <!-- ============================================================= -->
-<!--                      THE CODEBASE  ·  PROFILE                 -->
+<!--                 THE CODEBASE  ·  FOUNDER PROFILE              -->
 <!-- ============================================================= -->
 
 <div align="center">
@@ -7,7 +7,7 @@
 <img src="./assets/neural-header.svg" width="100%" alt="The Codebase — AI · Data · Security Engineering"/>
 
 <a href="https://github.com/thecodebasedot">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2C9CF0&center=true&vCenter=true&width=620&lines=AI+Systems+Engineering;Data+Infrastructure+%26+Pipelines;Secure+Software+Architecture;Production-Oriented%2C+Modular+Design" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2C9CF0&center=true&vCenter=true&width=640&lines=Founder+of+The+Codebase;AI+%2F+ML+Engineer;Building+Intelligent+Systems;Security-First+Software+Architect" alt="Typing SVG"/>
 </a>
 
 <br/>
@@ -24,45 +24,36 @@
 
 ---
 
-## ◆ About
+## ◆ The Founder
 
-> **The Codebase** is an engineering portfolio focused on intelligent systems, scalable data
-> platforms, and security-first software infrastructure. Every repository is built to reflect
-> **research-driven engineering**, **production-oriented architecture**, and **modular system design**.
+<table>
+<tr>
+<td valign="top">
 
-- 🧠 Building **AI / ML systems** — from data ingestion to model integration
-- 🛡️ Designing **secure-by-default** software and monitoring frameworks
-- 🏗️ Engineering **distributed data pipelines** and analytical infrastructure
-- 📍 United Kingdom · Open to research & engineering collaboration
+### Ijtihad Emon
+**Founder & AI / ML Engineer — The Codebase**
+📍 London, United Kingdom
 
----
+Founder of **The Codebase** — an engineering practice built around intelligent
+systems, scalable data platforms, and security-first software. I design and build
+from first principles: research-driven, production-oriented, and modular by default.
 
-## ◆ Featured Work
+My work spans the full engineering stack — from training and integrating machine
+learning models, to architecting data pipelines, to hardening software against
+real-world threats. The Codebase is where that work comes together under one vision:
+**engineering that is intelligent, dependable, and secure.**
 
-<div align="center">
+</td>
+</tr>
+</table>
 
-<a href="https://github.com/thecodebasedot/MediPredict">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=thecodebasedot&repo=MediPredict&theme=react&hide_border=true&bg_color=0D1117&title_color=2C9CF0&icon_color=2C5364" alt="MediPredict"/>
-</a>
-<a href="https://github.com/thecodebasedot/FraudShield-AI-Random-Forest">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=thecodebasedot&repo=FraudShield-AI-Random-Forest&theme=react&hide_border=true&bg_color=0D1117&title_color=2C9CF0&icon_color=2C5364" alt="FraudShield"/>
-</a>
-
-<a href="https://github.com/thecodebasedot/Sky">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=thecodebasedot&repo=Sky&theme=react&hide_border=true&bg_color=0D1117&title_color=2C9CF0&icon_color=2C5364" alt="Sky"/>
-</a>
-
-</div>
-
-| Project | Domain | Summary |
-| :--- | :--- | :--- |
-| **[MediPredict](https://github.com/thecodebasedot/MediPredict)** | Healthcare AI | Disease-detection system applying ML for clinical risk prediction. |
-| **[FraudShield&nbsp;AI](https://github.com/thecodebasedot/FraudShield-AI-Random-Forest)** | FinTech Security | Random-Forest engine flagging fraud indicators in banking & online transactions. |
-| **[Sky](https://github.com/thecodebasedot/Sky)** | Mobile | Cross-platform mobile communication application (Flutter / Dart). |
+> _Founding note — this section is written to be personalised. Share your real story
+> (why you started The Codebase, your background, years of experience, milestones) and
+> it will be placed here exactly as you want it._
 
 ---
 
-## ◆ Engineering Capabilities
+## ◆ Programming Abilities & Expertise
 
 <table>
 <tr>
@@ -111,7 +102,7 @@
 
 ---
 
-## ◆ Technology Stack
+## ◆ Technical Toolbox
 
 <div align="center">
 
@@ -175,7 +166,7 @@
 
 ---
 
-## ◆ Engineering Principles
+## ◆ Engineering Philosophy
 
 <div align="center">
 
