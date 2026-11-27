@@ -36,32 +36,6 @@
 - 📍 United Kingdom · Open to research & engineering collaboration
 
 ---
-
-## ◆ Featured Work
-
-<div align="center">
-
-<a href="https://github.com/thecodebasedot/MediPredict">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=thecodebasedot&repo=MediPredict&theme=react&hide_border=true&bg_color=0D1117&title_color=2C9CF0&icon_color=2C5364" alt="MediPredict"/>
-</a>
-<a href="https://github.com/thecodebasedot/FraudShield-AI-Random-Forest">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=thecodebasedot&repo=FraudShield-AI-Random-Forest&theme=react&hide_border=true&bg_color=0D1117&title_color=2C9CF0&icon_color=2C5364" alt="FraudShield"/>
-</a>
-
-<a href="https://github.com/thecodebasedot/Sky">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=thecodebasedot&repo=Sky&theme=react&hide_border=true&bg_color=0D1117&title_color=2C9CF0&icon_color=2C5364" alt="Sky"/>
-</a>
-
-</div>
-
-| Project | Domain | Summary |
-| :--- | :--- | :--- |
-| **[MediPredict](https://github.com/thecodebasedot/MediPredict)** | Healthcare AI | Disease-detection system applying ML for clinical risk prediction. |
-| **[FraudShield&nbsp;AI](https://github.com/thecodebasedot/FraudShield-AI-Random-Forest)** | FinTech Security | Random-Forest engine flagging fraud indicators in banking & online transactions. |
-| **[Sky](https://github.com/thecodebasedot/Sky)** | Mobile | Cross-platform mobile communication application (Flutter / Dart). |
-
----
-
 ## ◆ Engineering Capabilities
 
 <table>
